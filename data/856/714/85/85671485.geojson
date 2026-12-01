@@ -28,20 +28,8 @@
     "mz:is_current":1,
     "mz:max_zoom":11.0,
     "mz:min_zoom":8.0,
-    "name:ara_x_preferred":[
-        "\u062e\u0628\u0632 \u0627\u0644\u0628\u064a\u062a\u0627"
-    ],
     "name:arz_x_preferred":[
         "\u0639\u064a\u0634 \u0628\u0644\u062f\u064a"
-    ],
-    "name:aze_x_preferred":[
-        "Pide"
-    ],
-    "name:bel_x_preferred":[
-        "\u041f\u0456\u0442\u0430"
-    ],
-    "name:bel_x_variant":[
-        "\u043f\u0456\u0442\u0430"
     ],
     "name:ben_x_preferred":[
         "\u09aa\u09bf\u099f\u09be"
@@ -57,9 +45,6 @@
     ],
     "name:ces_x_preferred":[
         "pita"
-    ],
-    "name:cym_x_preferred":[
-        "Bara pita"
     ],
     "name:dan_x_preferred":[
         "pita"
@@ -79,35 +64,17 @@
     "name:epo_x_preferred":[
         "Pita"
     ],
-    "name:est_x_preferred":[
-        "pita leib"
-    ],
-    "name:fas_x_preferred":[
-        "\u0646\u0627\u0646 \u067e\u06cc\u062a\u0627"
-    ],
-    "name:fin_x_preferred":[
-        "pitaleip\u00e4"
-    ],
     "name:fra_x_preferred":[
         "Mamou"
     ],
-    "name:fra_x_variant":[
-        "pain pita"
-    ],
     "name:glg_x_preferred":[
         "Pita"
-    ],
-    "name:heb_x_preferred":[
-        "\u05e4\u05d9\u05ea\u05d4"
     ],
     "name:hun_x_preferred":[
         "Pita"
     ],
     "name:hun_x_variant":[
         "pita"
-    ],
-    "name:hye_x_preferred":[
-        "\u054a\u056b\u057f\u0561"
     ],
     "name:ind_x_preferred":[
         "pita"
@@ -118,50 +85,20 @@
     "name:jav_x_preferred":[
         "Pita"
     ],
-    "name:jpn_x_preferred":[
-        "\u30d4\u30bf"
-    ],
-    "name:kat_x_preferred":[
-        "\u10de\u10d8\u10e2\u10d0"
-    ],
-    "name:kaz_x_preferred":[
-        "\u041f\u0438\u0442\u0442\u0430"
-    ],
-    "name:kor_x_preferred":[
-        "\ud53c\ud0c0"
-    ],
     "name:lav_x_preferred":[
         "pita"
-    ],
-    "name:mal_x_preferred":[
-        "\u0d2a\u0d3f\u0d31\u0d4d\u0d31"
     ],
     "name:mkd_x_preferred":[
         "\u041f\u0438\u0442\u0430"
     ],
-    "name:mri_x_preferred":[
-        "p\u0101paki"
-    ],
-    "name:msa_x_preferred":[
-        "Roti pita"
-    ],
     "name:nan_x_preferred":[
         "Pita"
-    ],
-    "name:nld_x_preferred":[
-        "pitabroodje"
     ],
     "name:nno_x_preferred":[
         "pita"
     ],
     "name:nob_x_preferred":[
         "pita"
-    ],
-    "name:pan_x_preferred":[
-        "\u0a2a\u0a40\u0a24\u0a3e"
-    ],
-    "name:pnb_x_preferred":[
-        "\u067e\u06cc\u062a\u0627"
     ],
     "name:pol_x_preferred":[
         "Pita"
@@ -181,38 +118,17 @@
     "name:spa_x_variant":[
         "pita"
     ],
-    "name:sqi_x_preferred":[
-        "Pitja"
-    ],
     "name:srp_x_preferred":[
         "\u041f\u0438\u0442\u0430"
-    ],
-    "name:swe_x_preferred":[
-        "pitabr\u00f6d"
     ],
     "name:tgl_x_preferred":[
         "Pita"
     ],
-    "name:tha_x_preferred":[
-        "\u0e1e\u0e35\u0e15\u0e32"
-    ],
     "name:tur_x_preferred":[
         "pita"
     ],
-    "name:ukr_x_preferred":[
-        "\u041f\u0456\u0442\u0430"
-    ],
-    "name:urd_x_preferred":[
-        "\u067e\u06cc\u062a\u0627"
-    ],
     "name:uzb_x_preferred":[
         "Pita"
-    ],
-    "name:yue_x_preferred":[
-        "\u6bd4\u5f97\u5305"
-    ],
-    "name:zho_x_preferred":[
-        "\u76ae\u5854\u997c"
     ],
     "ne:abbrev":"",
     "ne:adm0_a3":"GIN",
@@ -317,7 +233,7 @@
         "iso:code":"GN-PI",
         "iso:id":"GN-PI",
         "unlc:id":"GN-PI",
-        "wd:id":"Q211340"
+        "wd:id":"Q736507"
     },
     "wof:concordances_official":"iso:code",
     "wof:coterminous":[
@@ -339,7 +255,7 @@
     "wof:lang_x_spoken":[
         "fra"
     ],
-    "wof:lastmodified":1695884940,
+    "wof:lastmodified":1796136281,
     "wof:name":"Pita",
     "wof:parent_id":85632691,
     "wof:placetype":"region",

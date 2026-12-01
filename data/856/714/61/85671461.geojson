@@ -218,7 +218,7 @@
         "iso:code":"GN-LO",
         "iso:id":"GN-LO",
         "unlc:id":"GN-LO",
-        "wd:id":"Q229004"
+        "wd:id":"Q623145"
     },
     "wof:concordances_official":"iso:code",
     "wof:country":"GN",
@@ -237,7 +237,7 @@
     "wof:lang_x_spoken":[
         "fra"
     ],
-    "wof:lastmodified":1695884940,
+    "wof:lastmodified":1796136281,
     "wof:name":"Lola",
     "wof:parent_id":85632691,
     "wof:placetype":"region",

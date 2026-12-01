@@ -218,7 +218,7 @@
         "iso:code":"GN-BE",
         "iso:id":"GN-BE",
         "unlc:id":"GN-BE",
-        "wd:id":"Q3048208"
+        "wd:id":"Q853169"
     },
     "wof:concordances_official":"iso:code",
     "wof:country":"GN",
@@ -237,7 +237,7 @@
     "wof:lang_x_spoken":[
         "fra"
     ],
-    "wof:lastmodified":1695884939,
+    "wof:lastmodified":1796136281,
     "wof:name":"Beyla",
     "wof:parent_id":85632691,
     "wof:placetype":"region",
